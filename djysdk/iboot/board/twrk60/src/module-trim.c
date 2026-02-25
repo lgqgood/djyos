@@ -58,7 +58,7 @@
 #include "list.h"
 
 #include "../../twrk60/src/OS_prjcfg/include/IO_config.h"
-#include "..\heap\heap-in.h"
+#include "../heap/heap-in.h"
 #include "ymodem.h"
 
 extern ptu32_t ModuleInstall_DebugInfo(ptu32_t para);

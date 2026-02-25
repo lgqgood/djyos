@@ -17,7 +17,7 @@
 #include "stdlib.h"
 #include "sunri_types.h"
 #include "fpga_info.h"
-#include "easynorflash\easynorflash.h"
+#include "easynorflash/easynorflash.h"
 #include "fpga_address.h"
 #include "string.h"
 #include "chips.h"

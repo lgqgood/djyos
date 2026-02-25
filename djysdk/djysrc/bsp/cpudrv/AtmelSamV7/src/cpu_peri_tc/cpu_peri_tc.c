@@ -52,7 +52,7 @@
 // =============================================================================
 // 备注：由于提供给timer_core.c使用，所以不再做参数检查之类的
 
-#include "cfg\misc_config.h"
+#include "cfg/misc_config.h"
 #include "cpu_peri.h"
 #include "int.h"
 #include "cpu.h"

@@ -57,7 +57,7 @@
 #include "timer.h"
 #include "lowpower.h"
 #include "list.h"
-#include "..\heap\heap-in.h"
+#include "../heap/heap-in.h"
 
 extern ptu32_t ModuleInstall_DebugInfo(ptu32_t para);
 

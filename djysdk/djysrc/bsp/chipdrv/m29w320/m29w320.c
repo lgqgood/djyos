@@ -26,7 +26,7 @@
 #include "board_config.h"
 
 #include "m29w320.h"
-#include "easynorflash\easynorflash.h"
+#include "easynorflash/easynorflash.h"
 
 
 static struct EasynorFlashChip norflash_chip;

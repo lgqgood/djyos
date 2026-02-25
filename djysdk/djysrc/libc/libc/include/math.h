@@ -3,7 +3,7 @@
 #define  _MATH_H_
 
 #include "stdint.h"
-#include "sys\features.h"
+#include "sys/features.h"
 #include "_ansi.h"
 
 _BEGIN_STD_C
